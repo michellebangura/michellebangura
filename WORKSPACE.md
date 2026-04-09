@@ -11,9 +11,10 @@ The working environment expects the following sibling layout:
 
 ```
 /home/user/
-├── michellebangura/      # this repo (workspace hub)
-├── michellebglobal/      # Michelle Bangura | Global Transformation Executive (not yet on GitHub)
-└── kombragroup-site/     # KombraGroup site
+├── michellebangura/          # this repo (workspace hub)
+├── michellebglobal/          # Michelle Bangura | Global Transformation Executive (not yet on GitHub)
+├── kombragroup-site/         # KombraGroup site
+└── kombra-notebooklm-mcp/   # MCP server for NotebookLM Enterprise (not yet on GitHub)
 ```
 
 ## Setup
@@ -41,3 +42,4 @@ git push -u origin main
 - [`kombracare-site`](https://github.com/michellebangura/kombracare-site) — KombraCare home
 - [`kombravillage-site`](https://github.com/michellebangura/kombravillage-site) — KombraVillage home
 - [`assets`](https://github.com/michellebangura/assets) — shared public assets
+- `kombra-notebooklm-mcp` — MCP server for NotebookLM Enterprise + Vertex AI (not yet on GitHub)
